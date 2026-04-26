@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ADDC Darts App Privacy Policy</title>
+  <style>
+    body {
+      background: #050505;
+      color: #f2f2f2;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 30px 20px;
+    }
+
+    h1, h2 {
+      color: #9cff00;
+    }
+
+    h1 {
+      border-bottom: 2px solid #9cff00;
+      padding-bottom: 10px;
+    }
+
+    a {
+      color: #9cff00;
+    }
+
+    .box {
+      background: #111;
+      border: 1px solid #9cff00;
+      border-radius: 12px;
+      padding: 20px;
+      margin-top: 20px;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 14px;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>ADDC Darts App Privacy Policy</h1>
+
+  <p><strong>Effective Date:</strong> 26 April 2026</p>
+
+  <div class="box">
+    <p>
+      ADDC (“we”, “our”, “us”) operates the ADDC Darts App (“the App”).
+      This Privacy Policy explains how we collect, use, store, and protect your information when you use our App.
+    </p>
+  </div>
+
+  <h2>1. Information We Collect</h2>
+
+  <p>When you register or use the App, we may collect the following information:</p>
+
+  <ul>
+    <li>Email address</li>
+    <li>Autodarts username</li>
+    <li>Submitted darts average</li>
+    <li>Average verification screenshot</li>
+    <li>League, fixture, tournament, and match result data</li>
+    <li>Profile information, badges, standings, and statistics</li>
+    <li>Push notification tokens</li>
+    <li>Device and technical information for app performance and debugging</li>
+  </ul>
+
+  <h2>2. How We Use Your Information</h2>
+
+  <p>We use your information to:</p>
+
+  <ul>
+    <li>Create and manage your account</li>
+    <li>Approve player registrations</li>
+    <li>Place players into divisions</li>
+    <li>Run leagues, fixtures, tournaments, standings, and results</li>
+    <li>Send match reminders and tournament notifications</li>
+    <li>Improve app performance and fix issues</li>
+    <li>Protect the fairness and integrity of competitions</li>
+  </ul>
+
+  <h2>3. Data Sharing</h2>
+
+  <p>We do not sell your personal data.</p>
+
+  <p>
+    Some information, such as usernames, match results, league standings, and tournament history,
+    may be visible to other users of the App.
+  </p>
+
+  <p>
+    We may use third-party services to operate the App, including Supabase for database and authentication,
+    and Firebase Cloud Messaging for push notifications.
+  </p>
+
+  <h2>4. Data Storage and Security</h2>
+
+  <p>
+    Your data is stored using secure third-party infrastructure, including Supabase.
+    We take reasonable steps to protect your information from unauthorised access, loss, misuse, or alteration.
+  </p>
+
+  <h2>5. Push Notifications</h2>
+
+  <p>
+    The App may send push notifications for fixtures, tournament updates, match reminders,
+    admin decisions, and other important app activity.
+  </p>
+
+  <p>You can disable push notifications at any time in your device settings.</p>
+
+  <h2>6. Uploaded Content</h2>
+
+  <p>
+    Players may upload screenshots to verify their submitted darts average.
+    These screenshots are used for admin review and player placement.
+  </p>
+
+  <h2>7. Your Rights</h2>
+
+  <p>
+    If you are in the UK or European Economic Area, you may have rights under data protection law,
+    including the right to access, correct, or request deletion of your personal data.
+  </p>
+
+  <p>
+    To request access, correction, or deletion of your data, please contact us using the details below.
+  </p>
+
+  <h2>8. Account Deletion</h2>
+
+  <p>
+    You can request account deletion by contacting us.
+    Some non-personal competition records may be retained where needed to preserve league or tournament history.
+  </p>
+
+  <h2>9. Children’s Privacy</h2>
+
+  <p>
+    The App is not intended for children under the age of 13.
+    We do not knowingly collect personal data from children under 13.
+  </p>
+
+  <h2>10. Third-Party Services</h2>
+
+  <p>The App may use the following third-party services:</p>
+
+  <ul>
+    <li>Supabase — database, authentication, and file storage</li>
+    <li>Firebase Cloud Messaging — push notifications</li>
+    <li>Autodarts — username and possible future integration</li>
+  </ul>
+
+  <h2>11. Changes to This Privacy Policy</h2>
+
+  <p>
+    We may update this Privacy Policy from time to time.
+    Any updates will be posted on this page.
+  </p>
+
+  <h2>12. Contact Us</h2>
+
+  <p>
+    For privacy questions or data requests, contact:
+  </p>
+
+  <p>
+    <strong>Email:</strong> roudyrussellclan@gmail.com<br />
+    <strong>Community:</strong> ADDC Discord
+  </p>
+
+  <footer>
+    &copy; 2026 ADDC. For the community because we are the community.
+  </footer>
+
+</body>
+</html>
